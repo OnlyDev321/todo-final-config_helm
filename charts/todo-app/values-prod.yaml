@@ -3,7 +3,7 @@ environment: prod
 
 image:
   repository: asia-northeast3-docker.pkg.dev/cs-project-dcdnugk7/hau-repo/todo-gemini-agent-final
-  tag: "d2de0b19d23472e0c675ad5544c2bd238b9c9723@sha256:8d7749756b7d0631d4d298c651936b19e88840782e138ef139fe21d0a70a495c"
+  tag: "5b1b41b20827be428b0c79c4701a41baeb2c540e@sha256:791259d0e50a2121e92affd8dd582603324052ab0754a80ff4ea53805f6f93e2"
 
 replicaCount: 1
 
