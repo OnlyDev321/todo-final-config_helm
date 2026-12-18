@@ -1,0 +1,20 @@
+studentId: "20230127"
+environment: dev
+
+image:
+  repository: asia-northeast3-docker.pkg.dev/cs-project-dcdnugk7/hau-repo/todo-gemini-agent-final
+  tag: "final-20230127@sha256:bff4a0d757bee473ff6a08c6b8d5b476e4c4e00ccd02fc7f54bcbf4c10ca0441"
+
+replicaCount: 1
+
+autoscaling:
+  enabled: false
+
+service:
+  type: ClusterIP
+  port: 80
+
+env:
+  SQLITE_DB_LOCATION: /data/todo.db
+  AI_CLASSIFY_ENABLED: "false"
+  APP_ENV: "dev"
